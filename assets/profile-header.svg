@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ló José R. C. Coutinho</title>
+  <desc id="desc">Analista de Segurança da Informação com foco em IAM, segurança corporativa e dados.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2b"/>
+      <stop offset="100%" stop-color="#183b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36d1c4"/>
+      <stop offset="100%" stop-color="#78e0c1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="1050" cy="45" r="190" fill="#36d1c4" opacity=".08"/>
+  <circle cx="1110" cy="260" r="145" fill="#78e0c1" opacity=".07"/>
+  <path d="M0 252 C260 205 425 310 700 248 S1015 210 1200 245" fill="none" stroke="#78e0c1" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="72" y="74" width="7" height="148" rx="4" fill="url(#accent)"/>
+  <text x="108" y="133" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700">LÓ JOSÉ R. C. COUTINHO</text>
+  <text x="110" y="180" fill="#9fe8d6" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="2">SEGURANÇA DA INFORMAÇÃO · IAM · DADOS</text>
+  <text x="110" y="220" fill="#c6d3df" font-family="Arial, Helvetica, sans-serif" font-size="18">Sinop, Mato Grosso · Brasil</text>
+  <g fill="#b9c9d6" opacity=".85">
+    <circle cx="1050" cy="113" r="4"/><circle cx="1080" cy="113" r="4"/><circle cx="1110" cy="113" r="4"/>
+    <circle cx="1050" cy="143" r="4"/><circle cx="1080" cy="143" r="4"/><circle cx="1110" cy="143" r="4"/>
+    <circle cx="1050" cy="173" r="4"/><circle cx="1080" cy="173" r="4"/><circle cx="1110" cy="173" r="4"/>
+  </g>
+</svg>
