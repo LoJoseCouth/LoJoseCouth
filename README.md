@@ -1,7 +1,7 @@
 ![Ló José R. C. Coutinho | Segurança da Informação, IAM e Dados](assets/profile-header.svg)
 
 <p align="center">
-  <strong>Analista de Segurança da Informação</strong> · IAM · Segurança corporativa · Dados
+  <strong>Analista de Segurança da Informação</strong> · IAM · Segurança corporativa · Dados · Desenvolvimento
 </p>
 
 ## Perfil
@@ -16,8 +16,6 @@ Profissional de tecnologia com experiência em **Segurança da Informação, Eng
   Gestão de IAM, documentação de resposta a incidentes, monitoramento de vulnerabilidades e conscientização em segurança.
 - **Analista de Sistemas Jr.** · set/2024–nov/2025  
   Aplicações corporativas e APIs REST com Oracle APEX, PL/SQL e JavaScript; participação no ciclo de desenvolvimento, de requisitos e testes à implantação; análise de dados em Oracle Exadata.
-- **Almoxarife III** · dez/2023–set/2024  
-  Criação de dashboards em Power BI e apoio à gestão analítica de estoque.
 
 ### SIM Energias Renováveis · 2021–2023
 
